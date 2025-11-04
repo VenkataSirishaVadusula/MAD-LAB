@@ -1,0 +1,4 @@
+Introduction:
+- Mobile technologies: native (Android/iOS), hybrid (Cordova, Ionic), cross-platform (Flutter, React Native).
+- Android platform: APK packaging, Activities, Services, BroadcastReceivers, ContentProviders.
+- Android app components and lifecycle: Activity lifecycle, manifest, resources, Gradle build system.

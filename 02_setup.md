@@ -1,0 +1,5 @@
+- Install Android Studio (stable) and JDK 11+
+- Create new project -> Empty Activity -> choose package name
+- Configure SDK platforms and emulator (AVD)
+- Gradle build and run on emulator or device (enable USB debugging)
+- Useful SDK tools: adb, fastboot, SDK Manager
